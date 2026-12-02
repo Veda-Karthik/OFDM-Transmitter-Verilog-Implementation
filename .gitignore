@@ -1,0 +1,25 @@
+# Simulation artifacts
+build/
+*.vcd
+*.vvp
+*.log
+tb_manual
+input_bits.txt
+output_samples.txt
+
+# EDA / Synthesis tools (Vivado, Quartus, etc.)
+*.jou
+*.str
+*.xpr
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+.Xil/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
